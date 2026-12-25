@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Make Your World",
+  "short_name": "Make Your World",
+  "description": "Pinte e personalize mapas-múndi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon" }
+  ]
+}
